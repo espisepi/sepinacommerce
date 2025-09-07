@@ -1,0 +1,1 @@
+Proyecto ecommerce pensado para ser escalable y tener clientes con tiendas
